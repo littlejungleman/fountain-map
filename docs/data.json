@@ -1,5 +1,5 @@
 {
-  "updated_at": "17/12/2026, 15:39",
+  "updated_at": "18/12/2026, 15:37",
   "fountains": [
     {
       "name": "Aldgate Square fountains",
@@ -152,8 +152,8 @@
       "name": "Duke of York Square fountains Chelsea",
       "lat": 51.4914,
       "lon": -0.15978,
-      "status": "unknown",
-      "reported_at": null
+      "status": "off",
+      "reported_at": "18/12/2026 06:20 AM"
     },
     {
       "name": "Duke's Meadows paddling pool Chiswick",
@@ -222,8 +222,8 @@
       "name": "Goodman's Field fountains Aldgate",
       "lat": 51.513613,
       "lon": -0.069373,
-      "status": "unknown",
-      "reported_at": null
+      "status": "off",
+      "reported_at": "18/12/2026 06:36 AM"
     },
     {
       "name": "Granary Square fountains King's Cross",
@@ -453,8 +453,8 @@
       "name": "Rookery paddling pool Streatham Common",
       "lat": 51.42122,
       "lon": -0.11789,
-      "status": "on",
-      "reported_at": "23/06/2026 06:29 PM"
+      "status": "off",
+      "reported_at": "18/12/2026 02:48 AM"
     },
     {
       "name": "Rosemary Gardens water play Islington",
@@ -523,8 +523,8 @@
       "name": "St John at Hackney Churchyard Gardens fountains Hackney",
       "lat": 51.5494,
       "lon": -0.05349,
-      "status": "unknown",
-      "reported_at": null
+      "status": "off",
+      "reported_at": "18/12/2026 02:48 AM"
     },
     {
       "name": "St Mary's Churchyard Park fountains Elephant and Castle",
@@ -572,8 +572,8 @@
       "name": "The Children's Play Pavilion and Park splash pad Mile End Park",
       "lat": 51.52976,
       "lon": -0.03961,
-      "status": "unknown",
-      "reported_at": null
+      "status": "off",
+      "reported_at": "18/12/2026 06:36 AM"
     },
     {
       "name": "The Harlow splash park Harlow",
